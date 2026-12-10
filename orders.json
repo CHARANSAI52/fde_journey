@@ -1,0 +1,12 @@
+[
+  {"id": 1, "customer": "Asha", "status": "pending",
+   "items": [{"name": "Pen", "price": 2.5, "qty": 4}]},
+  {"id": 2, "customer": "Ravi", "status": "shipped",
+   "items": [{"name": "Book", "price": 12.0, "qty": 1}, {"name": "Bag", "price": 25.0, "qty": 1}]},
+  {"id": 3, "customer": "Meena", "status": "lost",
+   "items": [{"name": "Lamp", "price": 18.0, "qty": 1}]},
+  {"id": 4, "customer": "John", "status": "delivered",
+   "items": [{"name": "Mug", "price": "7.5", "qty": 2}]},
+  {"id": 5, "customer": "Sara", "status": "pending",
+   "items": [{"name": "Chair", "price": -40, "qty": 1}]}
+]
